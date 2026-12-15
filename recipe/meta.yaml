@@ -3,7 +3,7 @@
 
 package:
   name: r-mlr3filters
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bb22925ab5f05517a864fdf7587eff6cebb0e68cb78b8c4dffd1bfd7efd8ee29
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
